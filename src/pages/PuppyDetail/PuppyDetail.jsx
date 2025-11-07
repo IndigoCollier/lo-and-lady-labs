@@ -366,7 +366,7 @@ function PuppyDetail() {
 
         {/* Contact Information */}
         <div className="contact-section">
-          <div className="contact-card">
+          <div className="puppy-contact-card">
             <h3>Questions About {puppy.name}?</h3>
             <p>Our team is here to help you learn more about this special puppy.</p>
             <div className="contact-methods">
@@ -394,6 +394,7 @@ function PuppyDetail() {
             </div>
           </div>
         </div>
+        
 
         {/* Related Puppies */}
         {relatedPuppies.length > 0 && (

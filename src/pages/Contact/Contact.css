@@ -97,21 +97,21 @@
 .contact-methods {
   padding: 3rem 0;
   width: 100%;
-  display: flex;
+  display: flex ;
   justify-content: center;
-  
- 
 }
 
-.methods-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2.5rem;
-  max-width: 1200px;
-  width: 100%;
-  padding: 0 2rem;
-  justify-content: center;
-  align-items: flex-start;
+.contact-methods .methods-grid {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  gap: 2.5rem !important;
+  max-width: 1200px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  padding: 0 2rem !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
 }
 
 .contact-card {
@@ -188,8 +188,8 @@
 .contact-method {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
-  padding: 0.75rem;
+  gap: 0.5rem;
+  padding: 0.35rem 0.5rem;
   background: rgba(74, 144, 226, 0.05);
   border: 1px solid transparent;
   border-radius: 8px;
@@ -198,7 +198,6 @@
   text-align: left;
   color: #1B365D;
   font-weight: 500;
- 
 }
 
 .contact-method:hover {
@@ -431,8 +430,10 @@
   background: #FFFFFF;
 }
 
-/* Keep row layout on desktop and switch to column only on tablet/mobile */
-@media (max-width: 768px) {
+/* Removed problematic desktop media query - using default row layout above */
+
+/* Only switch to column on very small screens */
+@media (max-width: 400px) {
   .methods-grid {
     flex-direction: column;
     align-items: center;
@@ -514,10 +515,7 @@
     font-size: 1.125rem;
   }
   
-  .methods-grid {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-  }
+  /* methods-grid styling removed - keeping base row layout */
   
   .card-header {
     padding: 1rem;
@@ -530,7 +528,7 @@
   
   .contact-method,
   .availability {
-    padding: 0.5rem;
+    padding: 0.4rem;
     font-size: 0.875rem;
   }
   
